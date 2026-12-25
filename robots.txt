@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ranklakedawn.github.io/abyssal-lapidary-save-editor/sitemap.xml
